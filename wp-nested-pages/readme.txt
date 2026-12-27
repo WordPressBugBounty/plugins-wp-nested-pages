@@ -1,17 +1,31 @@
 === Nested Pages ===
 Contributors: kylephillips, hookandfilter
-Donate link: https://hookandfilter.com/
+Donate link: https://hookandfilter.com/?utm_source=wp-nested-pages&utm_medium=readme&utm_campaign=plugin-info&utm_content=donate-link
 Tags: pages, admin, nested, tree view, page tree, sort
 Requires at least: 3.8
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 3.4.0
+Stable tag: 3.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 Nested Pages provides a drag and drop interface for managing pages & posts in the WordPress admin, while maintaining quick edit functionality.
 
 == Description ==
+
+**New: Nested Pages Pro**
+
+Nested Pages Pro is the premium version of Nested Pages, rebuilt for large sites and busy teams. Your settings carry over when you upgrade, and custom code that uses Nested Pages' hooks and filters keeps working.
+
+* **Built for large sites:** a new listing that only draws the rows on screen. In our tests with 5,000 pages, it was ready to use in about 1.5 seconds instead of about 30, and reordering saves reliably on sites with thousands of pages.
+* **Undo:** take back a move or a trash with one click.
+* **Structure history:** see who moved, renamed or trashed a page, and when, and put it back with one click.
+* **Automatic redirects:** move or rename a page, and its old URL, and the old URLs of the pages under it, redirect to the new ones, so visitors and search engines don't land on "Page not found".
+* **Move several pages at once,** from anywhere in the tree, with their child pages.
+* **Export and import the page tree** as CSV or JSON: plan a site in a spreadsheet, or copy a structure from staging to live.
+* **And more:** columns you choose, saved views, dark mode, WooCommerce columns and menu sync for block themes.
+
+Nested Pages Pro needs WordPress 6.2 and PHP 8.0 or later. [Learn more about Nested Pages Pro](https://hookandfilter.com/products/nested-pages-pro?utm_source=wp-nested-pages&utm_medium=readme&utm_campaign=pro-upgrade&utm_content=pro-announcement)
 
 **Why use Nested Pages?**
 
@@ -23,9 +37,9 @@ Nested Pages provides a drag and drop interface for managing pages & posts in th
 * Works with any post type
 * Works on touch-enabled devices
 
-For more information visit [hookandfilter.com](https://hookandfilter.com/plugins/nested-pages/).
+For more information visit [hookandfilter.com](https://hookandfilter.com/plugins/nested-pages/?utm_source=wp-nested-pages&utm_medium=readme&utm_campaign=plugin-info&utm_content=description).
 
-**Important: Nested Pages requires WordPress version 3.8 or higher, and PHP version 5.4 or higher.**
+**Important: Nested Pages requires WordPress version 3.8 or higher, and PHP version 8.0 or higher.**
 
 **Languages:**
 
@@ -82,6 +96,11 @@ Nested Pages uses the same ordering methodology as WordPress core. The plugin of
 = Can I generate a menu using a custom post type? =
 No. The menu synchronization currently only works within the pages post type. 
 
+= How do I hide the messages about Nested Pages Pro? =
+The messages on the Nested Pages listing have a Dismiss or Hide link, which hides them for good for your user account. They, the Nested Pages Pro panel on the settings page and the two Upgrade links in Nested Pages' row on the Plugins screen only appear to users who can install plugins, and nowhere else in the admin. To turn them all off, for example on client sites, add this to your theme's functions.php or a plugin:
+
+`add_filter('nestedpages_pro_notices', '__return_false');`
+
 
 == Screenshots ==
 
@@ -104,6 +123,10 @@ No. The menu synchronization currently only works within the pages post type.
 9. The Nested Pages interface can be enabled on a per-post-type basis, with customizable options for each type.
 
 == Changelog ==
+
+= 3.4.1 =
+* Introducing Nested Pages Pro, built for large sites, teams, and anyone wanting an even more improved admin experience.
+* Various bug fixes
 
 = 3.4.0 =
 * Fixes undefined array key warning in PHP 8 when settings are not updated
